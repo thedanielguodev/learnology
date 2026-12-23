@@ -2,6 +2,8 @@
 
 A prototype for learning health vocabulary in short lessons, in English, Spanish or Chinese.
 
+**[Try the prototype](https://learnology-app.vercel.app)**
+
 A learner picks a language, topic and level, then works through units of multiple-choice and matching questions with an explanation after each answer. Finishing a unit unlocks the next. There is also a set of MCAT-style practice questions and a guided breathing exercise.
 
 > Educational use only. This is not medical advice, and the lesson content has not been reviewed by a clinician.
